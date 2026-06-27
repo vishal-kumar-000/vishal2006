@@ -1,0 +1,62 @@
+  * {
+            margin: 0 auto;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 600px;
+            height: 00px;
+            border: 2px solid red;
+        }
+
+        table thead tr th {
+            font-size: 22px;
+            background-color: black;
+            color: white;
+        }
+
+        table tbody tr td {
+            border: 2px solid red;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .one {
+            background-color: green;
+        }
+
+        .two {
+            background-color: red;
+        }
+
+        input {
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            border: 2px solid red;
+            border-radius: 10px;
+            width: 300px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        h3 {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+       .box p{
+        font-size:20px;
+        font-weight:bold;
+        margin:30px;
+       }
+       button{
+        padding:10px;
+        background-color:black;
+        color:white;
+        border:1px solid red;
+        border-radius:10px;
+        box-shadow:2px 4px 6px black;
+        font-weight:bold;
+       }
